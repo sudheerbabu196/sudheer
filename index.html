@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prathuri Sudheer Babu | Embedded & IoT Engineer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Unicons & FontAwesome -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- Custom Follower Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- 3D Particles Background -->
+    <div id="particles-js"></div>
+    <div class="ambient-glow"></div>
+
+    <!-- Fixed Navbar -->
+    <header class="header glass-panel" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo neon-text">Sudheer<span class="punct">_</span></a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#timeline" class="nav__link">Timeline</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#achievements" class="nav__link">Impact</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="uil uil-times"></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class="uil uil-align-right"></i></div>
+        </nav>
+    </header>
+
+    <main class="main">
+        
+        <!-- HERO SECTION -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data gsap-hero">
+                    <div class="home__badge">
+                        <i class="uil uil-bolt"></i> <span class="badge-text">Turning Ideas into Intelligent Systems</span>
+                    </div>
+                    <h1 class="home__title">
+                        Prathuri <br> <span class="gradient-text gradient-blue-purple">Sudheer Babu</span>
+                    </h1>
+                    <h3 class="home__subtitle typing-container">
+                        <span id="typed-text"></span><span class="cursor">|</span>
+                    </h3>
+                    <p class="home__description">
+                        Electrical & Electronics Engineer | IoT & Embedded Systems Enthusiast based in Amaravati, India.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#projects" class="btn btn-primary glow-btn magnetic">
+                            View Engineering Projects <i class="uil uil-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline magnetic">
+                            Let's Connect
+                        </a>
+                    </div>
+                </div>
+                <!-- Profile Image -->
+                <div class="home__image-wrapper gsap-hero">
+                    <div class="profile-card tilt-effect">
+                        <div class="profile-glow"></div>
+                        <img src="./assets/profile_pic.jpg" alt="Prathuri Sudheer Babu" class="profile-img">
+                        <div class="floating-badge badge-1"><i class="uil uil-circuit"></i> Embedded</div>
+                        <div class="floating-badge badge-2"><i class="uil uil-wifi-router"></i> IoT</div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- INFINITE MARQUEE (Premium Feature) -->
+        <div class="marquee-section border-top-glow border-bottom-glow">
+            <div class="marquee-content">
+                <span>IOT ARCHITECTURE</span><span class="punct">✦</span>
+                <span>EMBEDDED SYSTEMS</span><span class="punct">✦</span>
+                <span>SMART AUTOMATION</span><span class="punct">✦</span>
+                <span>HARDWARE DESIGN</span><span class="punct">✦</span>
+                <span>ROBOTICS</span><span class="punct">✦</span>
+                <span>CIRCUIT DESIGN</span><span class="punct">✦</span>
+                <span>IOT ARCHITECTURE</span><span class="punct">✦</span>
+                <span>EMBEDDED SYSTEMS</span><span class="punct">✦</span>
+                <span>SMART AUTOMATION</span><span class="punct">✦</span>
+                <span>HARDWARE DESIGN</span><span class="punct">✦</span>
+                <span>ROBOTICS</span><span class="punct">✦</span>
+                <span>CIRCUIT DESIGN</span><span class="punct">✦</span>
+            </div>
+        </div>
+
+        <!-- ABOUT & BRANDING SECTION -->
+        <section class="about section" id="about">
+            <h2 class="section__title gsap-reveal">About Me</h2>
+            <span class="section__subtitle gsap-reveal">The Engineer Behind the Systems</span>
+            
+            <div class="about__container container glass-panel gsap-reveal">
+                <div class="about__quote">
+                    <i class="uil uil-quote-left"></i>
+                    <h2>"Turning Electrical Ideas into Intelligent Systems <span class="neon-purple">⚡</span>"</h2>
+                </div>
+                <div class="about__content">
+                    <p class="about__text">
+                        I am a highly motivated <strong>Electrical & Electronics Engineer</strong> with a profound passion for IoT and Embedded Systems. From a strong foundation built during my schooling at ZPHS Mandadam to securing a <strong>Distinction (83.21%)</strong> in my Diploma in EEE, my journey has been driven by solving real-world engineering problems.
+                    </p>
+                    <p class="about__text">
+                        Currently pursuing my B.Tech at <strong>Andhra Loyola Institute of Engineering and Technology</strong>, I focus on creating energy-efficient, automated, and impactful technologies. Whether designing a regenerative braking system or a smart IoT dashboard, I merge theory with hands-on innovation.
+                    </p>
+                    
+                    <div class="about__stats grid">
+                        <div class="stat-box">
+                            <h3 class="stat-number">1st</h3>
+                            <span class="stat-name">Class Diploma<br>(83.21%)</span>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="stat-number">80%</h3>
+                            <span class="stat-name">NPTEL IoT<br>Certification (Elite)</span>
+                        </div>
+                        <div class="stat-box">
+                            <h3 class="stat-number">10+</h3>
+                            <span class="stat-name">Hardware &<br>Software Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE SECTION (Education & Milestones) -->
+        <section class="timeline section" id="timeline">
+            <h2 class="section__title gsap-reveal">My Journey</h2>
+            <span class="section__subtitle gsap-reveal">Education & Milestones</span>
+
+            <div class="timeline__container container">
+                <div class="timeline__line">
+                    <div class="timeline__line-fill"></div>
+                </div>
+                
+                <!-- BTech -->
+                <div class="timeline__item gsap-reveal">
+                    <div class="timeline__dot pulse"></div>
+                    <div class="timeline__content glass-panel tilt-effect">
+                        <span class="timeline__date">Ongoing</span>
+                        <h3 class="timeline__title">B.Tech in Electrical & Electronics Engineering</h3>
+                        <p class="timeline__subtitle">Andhra Loyola Institute of Engineering and Technology (ALIET)</p>
+                        <p class="timeline__text">Focusing on advanced IoT, control systems, and power electronics integrations.</p>
+                    </div>
+                </div>
+
+                <!-- Diploma -->
+                <div class="timeline__item gsap-reveal">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__content glass-panel tilt-effect has-doc-image">
+                        <img src="./assets/cert_diploma.jpg" alt="Diploma Certificate" class="doc-hover-img">
+                        <span class="timeline__date">Mar/Apr 2024</span>
+                        <h3 class="timeline__title">Diploma in Electrical & Electronics Engineering</h3>
+                        <p class="timeline__subtitle">AANM & VVRSR POLYTECHNIC - GUDLAVALLERU</p>
+                        <p class="timeline__text">Secured <strong>First Class (Distinction) with 83.21%</strong> (5037 marks). Included an intensive 6 months industrial training.</p>
+                    </div>
+                </div>
+
+                <!-- SSC -->
+                <div class="timeline__item gsap-reveal">
+                    <div class="timeline__dot"></div>
+                    <div class="timeline__content glass-panel tilt-effect has-doc-image">
+                        <img src="./assets/cert_ssc.jpg" alt="SSC Certificate" class="doc-hover-img">
+                        <span class="timeline__date">Foundation</span>
+                        <h3 class="timeline__title">Secondary School Certificate (SSC)</h3>
+                        <p class="timeline__subtitle">ZPHS Mandadam</p>
+                        <p class="timeline__text">Strong foundation in science and mathematics, sparking the initial passion for electrical engineering.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills section" id="skills">
+            <h2 class="section__title gsap-reveal">Technical Arsenal</h2>
+            <span class="section__subtitle gsap-reveal">Tools & Technologies</span>
+
+            <div class="skills__container container grid">
+                <!-- Group 1 -->
+                <div class="skills__group glass-panel gsap-reveal">
+                    <h3 class="skills__title"><i class="uil uil-processor"></i> Hardware & Systems</h3>
+                    
+                    <div class="skills__data">
+                        <div class="skills__titles">
+                            <span class="skills__name">Embedded Systems</span>
+                            <span class="skills__number">90%</span>
+                        </div>
+                        <div class="skills__bar">
+                            <span class="skills__percentage skills-embed"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__titles">
+                            <span class="skills__name">Arduino & Microcontrollers</span>
+                            <span class="skills__number">85%</span>
+                        </div>
+                        <div class="skills__bar">
+                            <span class="skills__percentage skills-ard"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__titles">
+                            <span class="skills__name">Electrical Circuits</span>
+                            <span class="skills__number">90%</span>
+                        </div>
+                        <div class="skills__bar">
+                            <span class="skills__percentage skills-circ"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 2 -->
+                <div class="skills__group glass-panel gsap-reveal">
+                    <h3 class="skills__title"><i class="uil uil-cloud-wifi"></i> IoT & Automation</h3>
+                    
+                    <div class="skills__data">
+                        <div class="skills__titles">
+                            <span class="skills__name">Internet of Things (IoT)</span>
+                            <span class="skills__number">85%</span>
+                        </div>
+                        <div class="skills__bar">
+                            <span class="skills__percentage skills-iot"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__titles">
+                            <span class="skills__name">Sensors & Automation</span>
+                            <span class="skills__number">80%</span>
+                        </div>
+                        <div class="skills__bar">
+                            <span class="skills__percentage skills-sens"></span>
+                        </div>
+                    </div>
+
+                    <div class="skills__data">
+                        <div class="skills__titles">
+                            <span class="skills__name">Basic Programming (C/Python)</span>
+                            <span class="skills__number">75%</span>
+                        </div>
+                        <div class="skills__bar">
+                            <span class="skills__percentage skills-prog"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS / CASE STUDIES -->
+        <section class="projects section" id="projects">
+            <h2 class="section__title gsap-reveal">Featured Engineering</h2>
+            <span class="section__subtitle gsap-reveal">Projects & Case Studies</span>
+
+            <div class="projects__container container">
+                
+                <!-- Project 1 (Featured) -->
+                <div class="project__card glass-panel gsap-reveal">
+                    <div class="project__image-container">
+                        <img src="./assets/project_brake.png" alt="Regenerative Braking" class="project__img">
+                        <div class="project__badge premium">Featured Project ⭐</div>
+                    </div>
+                    <div class="project__details">
+                        <h3 class="project__title">Regenerative Braking System</h3>
+                        <div class="project__case-item">
+                            <h4><i class="uil uil-exclamation-triangle neon-orange"></i> Problem:</h4>
+                            <p>Massive kinetic energy is lost as heat in conventional EV braking systems.</p>
+                        </div>
+                        <div class="project__case-item">
+                            <h4><i class="uil uil-lightbulb-alt neon-blue"></i> Solution:</h4>
+                            <p>Built a system to convert kinetic energy back into electrical energy during deceleration.</p>
+                        </div>
+                        <div class="project__tech">
+                            <span class="tech-pill">Electric Motor</span>
+                            <span class="tech-pill">Generator Mode</span>
+                            <span class="tech-pill">Battery Storage</span>
+                        </div>
+                        <div class="project__result">
+                            <i class="uil uil-chart-line"></i> <strong>Result:</strong> Achieved 40–65% energy recovery efficiency, directly proving real-world EV applications.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project__card glass-panel reverse gsap-reveal">
+                    <div class="project__details">
+                        <h3 class="project__title">Smart Auto Exhaust Fan System</h3>
+                        <div class="project__case-item">
+                            <h4><i class="uil uil-exclamation-triangle neon-orange"></i> Problem:</h4>
+                            <p>Poor ventilation, energy wastage, and lack of automated safety control in enclosed rooms.</p>
+                        </div>
+                        <div class="project__case-item">
+                            <h4><i class="uil uil-lightbulb-alt neon-blue"></i> Solution:</h4>
+                            <p>An IoT-enabled automatic exhaust fan that triggers based on real-time temperature and smoke detection.</p>
+                        </div>
+                        <div class="project__tech">
+                            <span class="tech-pill">Arduino</span>
+                            <span class="tech-pill">Temp/Smoke Sensors</span>
+                            <span class="tech-pill">Relay Module</span>
+                        </div>
+                        <div class="project__result">
+                            <i class="uil uil-chart-line"></i> <strong>Result:</strong> Vastly improved indoor air quality while reducing manual intervention to zero.
+                        </div>
+                    </div>
+                    <div class="project__image-container">
+                        <img src="./assets/project_fan.png" alt="Auto Exhaust Fan" class="project__img">
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project__card glass-panel gsap-reveal">
+                    <div class="project__image-container">
+                        <img src="./assets/project_light.png" alt="Automatic Street Light" class="project__img">
+                    </div>
+                    <div class="project__details">
+                        <h3 class="project__title">Automatic Street Light System</h3>
+                        <div class="project__case-item">
+                            <h4><i class="uil uil-exclamation-triangle neon-orange"></i> Problem:</h4>
+                            <p>Millions of watts are wasted globally by street lights operating manually regardless of ambient lighting.</p>
+                        </div>
+                        <div class="project__case-item">
+                            <h4><i class="uil uil-lightbulb-alt neon-blue"></i> Solution:</h4>
+                            <p>A smart energy system that turns lights ON/OFF autonomously based on ambient light intensity.</p>
+                        </div>
+                        <div class="project__tech">
+                            <span class="tech-pill">LDR Sensor</span>
+                            <span class="tech-pill">Microcontroller</span>
+                            <span class="tech-pill">Relay Mechanism</span>
+                        </div>
+                        <div class="project__result">
+                            <i class="uil uil-chart-line"></i> <strong>Result:</strong> Demonstrated massive reduction in energy consumption for municipal/grid applications.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="certifications section" id="achievements">
+            <h2 class="section__title gsap-reveal">Verified Knowledge</h2>
+            <span class="section__subtitle gsap-reveal">Seminars & Certifications</span>
+
+            <div class="certifications__grid container gsap-reveal">
+                <!-- Cert 1 -->
+                <div class="cert-glass-card tilt-effect has-image">
+                    <img src="./assets/cert_nptel.jpg" alt="NPTEL IoT Certification" class="cert-bg-img">
+                    <div class="cert-content">
+                        <div class="cert-icon"><i class="uil uil-award"></i></div>
+                        <h3>NPTEL IoT Certification</h3>
+                        <div class="cert-meta">Elite Badge | 80%</div>
+                        <p>Introduction to Internet of Things passing with Elite distinction.</p>
+                    </div>
+                </div>
+                <!-- Cert 2 -->
+                <div class="cert-glass-card tilt-effect has-image">
+                    <img src="./assets/cert_mbotix.jpg" alt="M-Botix" class="cert-bg-img">
+                    <div class="cert-content">
+                        <div class="cert-icon"><i class="uil uil-robot"></i></div>
+                        <h3>M-botix Training</h3>
+                        <div class="cert-meta">ChefRobotics Tech</div>
+                        <p>Advanced practical training on robotics and embedded integrations conducted at ALIET.</p>
+                    </div>
+                </div>
+                <!-- Cert 3 -->
+                <div class="cert-glass-card tilt-effect has-image">
+                    <img src="./assets/cert_iot.jpg" alt="IoT Solutions" class="cert-bg-img">
+                    <div class="cert-content">
+                        <div class="cert-icon"><i class="uil uil-circuit"></i></div>
+                        <h3>IoT Solutions Workshop</h3>
+                        <div class="cert-meta">SRC e-Solutions</div>
+                        <p>1-week intense skill course on "Building IoT Solutions with Embedded Systems".</p>
+                    </div>
+                </div>
+                <!-- Cert 4 -->
+                <div class="cert-glass-card tilt-effect has-image">
+                    <img src="./assets/cert_tech.jpg" alt="Technical Ed" class="cert-bg-img">
+                    <div class="cert-content">
+                        <div class="cert-icon"><i class="uil uil-book-reader"></i></div>
+                        <h3>Technical Ed. Basics</h3>
+                        <div class="cert-meta">VIT-AP University</div>
+                        <p>One-day intensive workshop establishing fundamentals of technical education.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECRUITER SECTION (Why Hire Me) -->
+        <section class="recruiter section glass-panel-full gsap-reveal">
+            <div class="recruiter__container container grid">
+                <div class="recruiter__content">
+                    <h2>Why Hire Me? <span class="gradient-text gradient-blue-purple">The Engineering Edge</span></h2>
+                    <p>When you bring me onto your team, you're not just hiring an entry-level student; you're gaining an engineer who thinks in systems and solves with hardware.</p>
+                    <ul class="recruiter__list">
+                        <li><i class="uil uil-check-circle"></i> <strong>Strong Fundamentals:</strong> Deep mathematical and theoretical Electrical Eng. knowledge.</li>
+                        <li><i class="uil uil-check-circle"></i> <strong>Hands-on Project Experience:</strong> Proven ability to synthesize hardware and software (IoT).</li>
+                        <li><i class="uil uil-check-circle"></i> <strong>Problem-Solving Mindset:</strong> Unstoppable drive to troubleshoot and optimize systems.</li>
+                        <li><i class="uil uil-check-circle"></i> <strong>Fast Learner:</strong> Elite NPTEL certifications and diverse workshop completions.</li>
+                    </ul>
+                </div>
+                <div class="recruiter__action">
+                    <div class="github-stats glass-panel">
+                        <h3><i class="uil uil-github-alt"></i> GitHub & Open Source</h3>
+                        <div class="git-metrics">
+                            <div class="metric"><span>15+</span> Repositories</div>
+                            <div class="metric"><span>300+</span> Commits</div>
+                        </div>
+                        <a href="https://github.com/prathurisudheerbabu" class="btn btn-outline small-btn mt-2">View Source Code <i class="uil uil-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <h2 class="section__title gsap-reveal">Establish a Connection</h2>
+            <span class="section__subtitle gsap-reveal">Network & Opportunities</span>
+
+            <div class="contact__container container grid gsap-reveal">
+                <div class="contact__socials grid">
+                    <a href="mailto:hello@prathurisudheer.com" class="social-glass-card tilt-effect">
+                        <i class="uil uil-envelope-shield"></i>
+                        <h4>Email</h4>
+                        <span>hello@prathuri.com</span>
+                    </a>
+                    <a href="#" class="social-glass-card tilt-effect">
+                        <i class="uil uil-linkedin"></i>
+                        <h4>LinkedIn</h4>
+                        <span>Prathuri Sudheer Babu</span>
+                    </a>
+                    <a href="#" class="social-glass-card tilt-effect">
+                        <i class="uil uil-map-marker"></i>
+                        <h4>Location</h4>
+                        <span>Mandadam, AP, India</span>
+                    </a>
+                </div>
+
+                <form class="contact__form glass-panel">
+                    <h3>Send a Direct Message</h3>
+                    <div class="form-group grid-2">
+                        <div class="input-box">
+                            <label>Name</label>
+                            <input type="text" placeholder="John Doe">
+                        </div>
+                        <div class="input-box">
+                            <label>Email ID</label>
+                            <input type="email" placeholder="john@company.com">
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <label>Message Focus</label>
+                        <input type="text" placeholder="Opportunity / Project Collaboration">
+                    </div>
+                    <div class="input-box mt-2">
+                        <label>Transmission</label>
+                        <textarea rows="5" placeholder="Write your brief here..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-primary glow-btn full-width mt-3">Execute Send <i class="uil uil-message"></i></button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer border-top-glow">
+        <div class="container footer-content">
+            <h2 class="neon-text">Sudheer<span class="punct">.</span></h2>
+            <p>Electrical & Electronics Engineer | Turning ideas into real-world mechanics.</p>
+            <p class="copyright">© 2026 Prathuri Sudheer Babu. All Systems Operational.</p>
+        </div>
+    </footer>
+
+    <!-- AI CHAT MOCKUP (WOW FEATURE) -->
+    <div class="ai-chat-widget">
+        <div class="ai-button" id="ai-toggle">
+            <i class="uil uil-robot"></i>
+        </div>
+        <div class="ai-window glass-panel" id="ai-window">
+            <div class="ai-header border-bottom-glow">
+                <span>Ask about Sudheer</span>
+                <i class="uil uil-times ai-close" id="ai-close"></i>
+            </div>
+            <div class="ai-body" id="ai-chat-body">
+                <div class="ai-msg bot">Hello! I am Sudheer's AI assistant. Ask me about his projects, skills, or how to hire him! ⚡</div>
+            </div>
+            <div class="ai-input">
+                <input type="text" id="ai-text-input" placeholder="Ask a question...">
+                <button id="ai-send"><i class="uil uil-message"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close"><i class="uil uil-times"></i></span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Scripts -->
+    <!-- Particles, GSAP, Tilt included via CDN -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    
+    <!-- Main logic -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
